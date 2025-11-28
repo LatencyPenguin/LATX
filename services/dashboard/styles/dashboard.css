@@ -1,0 +1,73 @@
+.lp-root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+  background: radial-gradient(circle at top, #111827, #020617);
+  color: #e5e7eb;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.lp-header h1 {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+.lp-header p {
+  opacity: 0.75;
+}
+
+.lp-main {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 16px;
+}
+
+.lp-card {
+  background: rgba(15, 23, 42, 0.85);
+  border-radius: 16px;
+  padding: 16px 20px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+
+.lp-score {
+  font-size: 32px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.lp-flags {
+  margin-top: 8px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.lp-flag {
+  background: rgba(59, 130, 246, 0.2);
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 12px;
+}
+
+.lp-chart-placeholder {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.6;
+  border: 1px dashed rgba(148, 163, 184, 0.5);
+  border-radius: 12px;
+  margin-top: 12px;
+}
+
+.lp-list {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0 0;
+}
+
+.lp-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+}

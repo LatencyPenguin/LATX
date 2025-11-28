@@ -1,0 +1,8 @@
+{
+  "mint": "LATX_MOCK_MINT",
+  "transfers": [
+    {"slot": 10001, "wallet": "WalletA", "amount": 1200.5, "type": "buy"},
+    {"slot": 10002, "wallet": "WalletB", "amount": 800.2, "type": "buy"},
+    {"slot": 10003, "wallet": "WalletA", "amount": 300.0, "type": "sell"}
+  ]
+}
